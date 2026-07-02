@@ -18,7 +18,7 @@ class TestableMailSender(MailSender):
     def __init__(self):
         self._send_mail_count = 0
 
-    def send_email(self, schedule):
+    def send_mail(self, schedule):
         print("테스트용 email send 실행")
         self._send_mail_count += 1
 
